@@ -22,7 +22,7 @@
 * Install downloaded Java 8 JDK.
 * ### **Configure environment variables:**
 * System Properties -> Environment Variables -> System Variables -> New -> `JAVA_HOME` and Value as `C:Program Files\Java\jdk1.8.0_151` (path where JDK is installed)
-* System Properties -> Environment Variables -> System Variables -> Select `Path` and Edit -> Add `%JAVA_HOME%\bin%`
+* System Properties -> Environment Variables -> System Variables -> Select `Path` and Edit -> Add `%JAVA_HOME%\bin`
 * Once Environment variables are configured, open command prompt and run `java -v` and `echo $JAVA_HOME` to check whether java version installed is returned. e.g <br/> 
 `$ java -version`<br/> 
 `$ java version "1.8.0_101"<br/> 
