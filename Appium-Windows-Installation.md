@@ -82,7 +82,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)`
 * Copy the SDK path from Android Studio as shown below: File -> Project Structure
 ![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_18.png)
 * Goto Configure environment variables: System Properties -> Environment Variables -> System Variables -> New -> `ANDROID_HOME` and Value as `C:Users\YourUser\AppData\Local\Android\SDK (path where SDK is installed)`
-* Add the Android sdk paths into your existing `PATH` variable value as `%ANDROID_HOME%\tools%;%ANDROID_HOME%\platform-tools%;%ANDROID_HOME%\build-tools%`
+* Add the Android sdk paths into your existing `PATH` variable value as `%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools;%ANDROID_HOME%\build-tools`
 
 ## Health Check:
 * Install Appium Doctor through terminal like `npm install -g appium-doctor`
