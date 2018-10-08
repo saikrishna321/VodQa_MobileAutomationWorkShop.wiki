@@ -30,7 +30,7 @@ Java(TM) SE Runtime Environment (build 1.8.0_101-b13)<br/>
 Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)`
 
 ## Appium Installation
-* Install npm install -g windows-build-tools
+* Open Powershell as admin and run `npm install -g windows-build-tools` (takes a while to complete)
 * Open command prompt or terminal and type `npm install -g appium@beta` to install appium globally.
 * Wait for installation to be completed successfully
 * Check whether Appium is installed properly from command prompt through `appium --version` command.
