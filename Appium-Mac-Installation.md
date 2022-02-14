@@ -1,7 +1,7 @@
 
 ### **Never EVER EVER EVER sudo install anything!!! It will make all our lives harder, trust me!**
 
-* Install Xcode or Upgrade to 9.X
+* Install Xcode or Upgrade to 13.X & above.
 * Goto the Mac Appstore and search for Xcode and click the Get button.
 * After installation, install the Commandline Tools.
 * Open a terminal and run `xcode-select --install`
@@ -30,9 +30,9 @@ If the version is less than 1.8 or the command is not recognized you need to ins
 * Click the Install button.
 
 **Install Node**
-* Open a terminal and run `brew install node`
-* Test install by running `npm --version`. Verify version 5.X.X or greater is returned.
-* Test Node is installed by running $ node -v. Verify version 8.X.X or greater is returned.
+* Open a terminal and run `brew install node@12`
+* Test install by running `npm --version`. Verify version `6.X.X` or greater is returned.
+* Test Node is installed by running $ node -v. Verify version `12.X.X` or greater is returned.
 
 **Install Android Studio**
 * Click [here](https://developer.android.com/studio/index.html#mac-bundle) to download.
@@ -68,13 +68,13 @@ Make note of the SDK Folder path, will help in setting to ANDROID_HOME into envi
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/15.png)
 
 ## Appium Installation
-* Open command prompt or terminal and type `npm install -g appium` to install appium globally. **The latest Appium version is** `1.18.1`. Please don't install Appium 2.0 beta.
+* Open command prompt or terminal and type `npm install -g appium@next` to install Appium 2.0 server globally. Refer [here](https://applitools.com/blog/appium-2-0-beta/) for more details.
 * Wait for the installation to be completed successfully
 * Check whether Appium is installed properly from command prompt through `appium --version` command.
 
 ## Health Check:
-* Install Appium Doctor through terminal like `npm install -g appium-doctor`
-* Once installation is successful, run `appium-doctor --android` to check health of android appium setup. If everything is **GREEN** then we are good to start.
+* Install Appium Doctor through the terminal like `npm install -g appium-doctor`
+* Once installation is successful, run `appium-doctor --android` to check the health of android appium setup. If everything is **GREEN** then we are good to start.
 
 ## Install Appium Desktop:
 * Download and Install Appium Desktop from [here](https://github.com/appium/appium-desktop/releases)
