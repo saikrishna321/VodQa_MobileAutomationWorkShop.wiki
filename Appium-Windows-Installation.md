@@ -31,7 +31,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)`
 
 ## Appium Installation
 * Open Powershell as admin and run `npm install -g windows-build-tools` (takes a while to complete)
-* Open command prompt or terminal and type `npm install -g appium@beta` to install appium server 2.0 globally. Refer [here](https://applitools.com/blog/appium-2-0-beta/) for more details.
+* Open command prompt or terminal and type `npm install -g appium@next` to install appium server 2.0 globally. Refer [here](https://applitools.com/blog/appium-2-0-beta/) for more details.
 * Wait for the installation to be completed successfully
 * Check whether Appium is installed properly from command prompt through `appium --version` command.
 
