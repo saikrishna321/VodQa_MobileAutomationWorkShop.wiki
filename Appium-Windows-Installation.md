@@ -1,5 +1,5 @@
 ## Node Installation
-* Download `node.js` **installer** from [here](https://nodejs.org/en/download/)
+* Download `node.js` **installer** from [here](https://nodejs.org/en/download/) - Recommeded above 12v
 * Accept terms and conditions and proceed forward for installation.
 * On Custom Setup window, Select `Add to PATH` option and proceed `Next`.
 * Click Install option to proceed with installation.
