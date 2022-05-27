@@ -64,11 +64,11 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)`
 
 ![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_12.png)
 
-* Select `Nougat (Download)` and click the `Download` option next to Nougat as shown below:
+* Select `Nougat (Download)` or any latests package and click the `Download` option next to Nougat as shown below:
 
 ![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_13.png)
 
-* Wait until Nougat is downloaded and click `Next`
+* Wait until Nougat(Selected package) is downloaded and click `Next`
 ![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_14.png)
 
 ![screenshot](https://github.com/saikrishna321/VodQa_MobileAutomationWorkShop/blob/master/screenshots/windows_15.png)
