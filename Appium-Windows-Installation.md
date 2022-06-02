@@ -93,3 +93,6 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)`
 
 ## Recommended IDE
 * Please install Community Edition of `Intellij IDEA` from [here](https://www.jetbrains.com/idea/download/#section=windows)
+
+## Maven
+* Please install maven and set to path - https://mkyong.com/maven/how-to-install-maven-in-windows/
