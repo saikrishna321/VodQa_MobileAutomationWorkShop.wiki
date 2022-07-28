@@ -88,8 +88,8 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)`
 * Install Appium Doctor through the terminal like `npm install -g appium-doctor`
 * Once installation is successful, run `appium-doctor --android` to check the health of the android appium setup. If everything is **GREEN** then we are good to start.
 
-## Install Appium Desktop:
-* Download and Install Appium Desktop from [here](https://github.com/appium/appium-desktop/releases)
+## Install Appium Inspector:
+* Download and Install Appium Inspector from [here](https://github.com/appium/appium-inspector/releases)
 
 ## Recommended IDE
 * Please install Community Edition of `Intellij IDEA` from [here](https://www.jetbrains.com/idea/download/#section=windows)
