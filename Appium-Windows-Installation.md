@@ -3,9 +3,11 @@
 * Accept terms and conditions and proceed forward for installation.
 * On Custom Setup window, Select `Add to PATH` option and proceed `Next`.
 * Click Install option to proceed with installation.
-* Once Installation is finished, open command prompt and run `node -v` to check whether it node version installed is returned. e.g 
+* Once Installation is finished, open the command prompt and run `node -v` to check whether the node version is returned. e.g 
 `$ node -v` <br/> 
-`$ v12.x.x`
+`$ v16.x.x`
+
+**Node 16 or higher and npm 6 or higher are required for appium 2.x.**
 
 ## Python Installation
 * Download **Python Installer** (i.e) `Windows x86-64 executable installer` from [here](https://www.python.org/downloads/windows/)
