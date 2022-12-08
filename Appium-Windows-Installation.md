@@ -1,5 +1,5 @@
 ## Node Installation
-* Download `node.js` **installer** from [here](https://nodejs.org/en/download/) - Recommeded above 12v
+* Download `node.js` **installer** from [here](https://nodejs.org/en/download/) - **Recommended above 16.14.0 version**
 * Accept terms and conditions and proceed forward for installation.
 * On Custom Setup window, Select `Add to PATH` option and proceed `Next`.
 * Click Install option to proceed with installation.
@@ -7,7 +7,7 @@
 `$ node -v` <br/> 
 `$ v16.x.x`
 
-**Node 16 or higher and npm 6 or higher are required for appium 2.x.**
+**Node **16.14.0** or higher and **npm 8** or higher are required for appium 2.x.**
 
 ## Python Installation
 * Download **Python Installer** (i.e) `Windows x86-64 executable installer` from [here](https://www.python.org/downloads/windows/)
