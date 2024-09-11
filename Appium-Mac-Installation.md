@@ -1,7 +1,7 @@
 
 ### **Never EVER EVER EVER sudo install anything!!! It will make all our lives harder, trust me!**
 
-* Install Xcode or Upgrade to 13.X & above.
+* Install Xcode.
 * Goto the Mac Appstore and search for Xcode and click the Get button.
 * After installation, install the Commandline Tools.
 * Open a terminal and run `xcode-select --install`
@@ -11,9 +11,6 @@
 * Open a terminal and run `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 * Test install by running $ brew --version. You should see something like Homebrew 1.4.1
 
-**Install Carthage**
-
-* Open a terminal and run `brew install carthage` This is need for iOS automation.
 
 **JAVA Installation**
 
@@ -30,9 +27,9 @@ If the version is less than 1.8 or the command is not recognized you need to ins
 * Click the Install button.
 
 **Install Node**
-* Open a terminal and run `brew install node@16.14.0`
-* Test install by running `npm --version`. Verify version `8.X.X` or greater is returned.
-* Test Node is installed by running $ node -v. Verify version `16.14.X` or greater is returned.
+* Open a terminal and run `brew install node@20`
+* Test install by running `npm --version`. Verify version `10.X.X` or greater is returned.
+* Test Node is installed by running $ node -v. Verify version `20.X.X` or greater is returned.
 
 **Install Android Studio**
 * Click [here](https://developer.android.com/studio/index.html#mac-bundle) to download.
