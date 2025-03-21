@@ -65,13 +65,10 @@ Make note of the SDK Folder path, will help in setting to ANDROID_HOME into envi
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/15.png)
 
 ## Appium Installation
-* Open command prompt or terminal and type `npm install -g appium@next` to install Appium 2.0 server globally. Refer [here](https://applitools.com/blog/appium-2-0-beta/) for more details.
+* Open command prompt or terminal and type `npm install -g appium` to install Appium 2.0 server globally.
 * Wait for the installation to be completed successfully
 * Check whether Appium is installed properly from command prompt through `appium --version` command.
 
-## Health Check:
-* Install Appium Doctor through the terminal like `npm install -g appium-doctor`
-* Once installation is successful, run `appium-doctor --android` to check the health of android appium setup. If everything is **GREEN** then we are good to start.
 
 ## Install Appium Inspector:
 * Download and Install Appium Inspector from [here](https://github.com/appium/appium-inspector/releases)
